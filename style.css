@@ -1,0 +1,27 @@
+* {
+    margin: 0%;
+}
+
+.Batman{ 
+    text-align: center; 
+}
+body{ 
+    background-color: rgb(43, 40, 40);
+    text-align: center;
+}
+
+a{
+   color: azure; 
+}
+.Robin{
+    margin: 10px ;
+    padding: 30px;
+    background-color: beige;
+    border-radius: 20px;
+    display: inline-block;
+    width: 350px;
+}
+
+.Contato{
+    background-color: rgb(43, 40, 40);
+}
